@@ -1,0 +1,141 @@
+{
+  "name": "Waveshare-ESP32-S3-Touch-LCD-1.85-SCH",
+  "owner_uuid": "7ff198e47ba04edfaab9548767fc6480",
+  "creator_uuid": "7ff198e47ba04edfaab9548767fc6480",
+  "created_at": "2026-12-02 21:51:04",
+  "updated_at": "2026-12-02 21:51:04",
+  "modifier_uuid": "7ff198e47ba04edfaab9548767fc6480",
+  "content": "Reconstructed from the official V2.1 schematic PDF",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "cf4850bc2e2f93d0",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "0210eb4df4061286": {
+        "uuid": "0210eb4df4061286",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "73036ed9003360c4": {
+        "uuid": "73036ed9003360c4",
+        "name": "Schematic1",
+        "board": "0210eb4df4061286",
+        "source": "",
+        "version": "1796227173703",
+        "updateTime": 1796227173703
+      }
+    },
+    "sheets": {
+      "c048e78d716c716f": {
+        "uuid": "c048e78d716c716f",
+        "title": "AUDIO",
+        "schematic_uuid": "73036ed9003360c4",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796224089299",
+        "updateTime": 1796224089299
+      },
+      "5d3d7f7c0bd98306": {
+        "uuid": "5d3d7f7c0bd98306",
+        "title": "CONNECTORS",
+        "schematic_uuid": "73036ed9003360c4",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796223876478",
+        "updateTime": 1796223876478
+      },
+      "94225563dc0b4109": {
+        "uuid": "94225563dc0b4109",
+        "title": "DISPLAY_SD",
+        "schematic_uuid": "73036ed9003360c4",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796227173703",
+        "updateTime": 1796227173703
+      },
+      "548c2cc91901d391": {
+        "uuid": "548c2cc91901d391",
+        "title": "ESP32",
+        "schematic_uuid": "73036ed9003360c4",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796222924443",
+        "updateTime": 1796222924443
+      },
+      "05f5e03c9e875bde": {
+        "uuid": "05f5e03c9e875bde",
+        "title": "POWER",
+        "schematic_uuid": "73036ed9003360c4",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796224032442",
+        "updateTime": 1796224032442
+      },
+      "77330c51344a9314": {
+        "uuid": "77330c51344a9314",
+        "title": "SENSORS_IO",
+        "schematic_uuid": "73036ed9003360c4",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796223887863",
+        "updateTime": 1796223887863
+      }
+    },
+    "pcbs": {
+      "5cc36398c97c9bfd": {
+        "uuid": "5cc36398c97c9bfd",
+        "title": "PCB1",
+        "board": "0210eb4df4061286",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796219466711",
+        "updateTime": 1796219466711
+      }
+    },
+    "panels": {
+      "7be1be01c745cb6b": {
+        "uuid": "7be1be01c745cb6b",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "7ff198e47ba04edfaab9548767fc6480"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "cf4850bc2e2f93d0",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

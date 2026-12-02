@@ -1,0 +1,7 @@
+# LCEDA Pro local cache / backups
+*.bak
+*.tmp
+*.autosave
+*~
+.DS_Store
+Thumbs.db
